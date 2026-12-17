@@ -1,0 +1,27 @@
+{
+  "title": "Your Booking Request — Aurora Bay Resort, Cox's Bazar",
+  "description": "Review your stay, add guest details and send your room booking request to Aurora Bay Resort on WhatsApp. Reception confirms availability; a 30% advance by bKash or bank transfer holds your dates.",
+  "canonical": null,
+  "robots": {
+    "index": false,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Your booking request — Aurora Bay Resort",
+    "description": "Check your dates, add guest details and send the request on WhatsApp. Nothing is charged on this page.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F3EC\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#08191A\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

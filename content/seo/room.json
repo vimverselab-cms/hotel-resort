@@ -1,0 +1,42 @@
+{
+  "title": "Rooms & Suites — Aurora Bay Resort, Cox's Bazar",
+  "description": "Explore Aurora Bay's rooms, suites and villas on Marine Drive, Cox's Bazar — bay deluxe rooms, sea-view premier rooms, family suites, a private villa and a penthouse. Live rates, offers and dates.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Rooms & Suites — Aurora Bay Resort",
+    "description": "Sea-facing rooms, garden suites and a private villa at Aurora Bay, Cox's Bazar. Check dates and request your stay on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Rooms & Suites — Aurora Bay Resort",
+    "description": "Sea-facing rooms and garden suites in Cox's Bazar. Live prices, offers, WhatsApp booking."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Aurora Bay Resort",
+    "url": "https://aurorabay.com.bd/room.html",
+    "telephone": "+8801817807594",
+    "priceRange": "৳8,500 – ৳50,000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Marine Drive, Kolatoli",
+      "addressLocality": "Cox's Bazar",
+      "addressCountry": "BD"
+    },
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00"
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F3EC\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#08191A\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

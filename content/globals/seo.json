@@ -1,0 +1,10 @@
+{
+  "siteName": "Aurora Bay Resort",
+  "titleTemplate": "%s · Aurora Bay Resort",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Aurora Bay Resort",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

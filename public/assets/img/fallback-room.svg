@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Room photograph unavailable">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE7DA"/>
+      <stop offset="1" stop-color="#DFD2BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <g fill="none" stroke="#0F3D3E" stroke-opacity=".5" stroke-width="4" stroke-linecap="round">
+    <path d="M440 560V470h320v90"/>
+    <path d="M470 470v-40a60 60 0 0 1 120 0v40"/>
+    <path d="M600 560v-60h30v60"/>
+    <path d="M380 560h440"/>
+  </g>
+  <text x="600" y="650" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#0F3D3E" fill-opacity=".7">Aurora Bay Resort</text>
+</svg>

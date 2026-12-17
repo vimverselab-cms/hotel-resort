@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#0f3d3e",
+    "primaryContrast": "#f7f3ec",
+    "background": "#f7f3ec",
+    "surface": "#fdfbf6",
+    "surfaceAlt": "#f2ebdf",
+    "text": "#1c1c1c",
+    "muted": "#69685f",
+    "border": "rgba(28, 28, 28, 0.12)"
+  },
+  "fonts": {
+    "heading": "'Cormorant', 'Georgia', serif",
+    "body": "'Jost', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

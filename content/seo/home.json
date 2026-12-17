@@ -1,0 +1,98 @@
+{
+  "title": "Aurora Bay Resort — Sea-Facing Rooms in Cox's Bazar | Book on WhatsApp",
+  "description": "Aurora Bay Resort is a 42-key boutique hotel on Marine Drive, Cox's Bazar. Sea-facing rooms, suites and villas, a lagoon pool in the palms, coastal dining and quiet beach days. Check dates and book on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Aurora Bay Resort — Where the sea softens the day",
+    "description": "Boutique sea-facing rooms, suites and villas on Marine Drive, Cox's Bazar. Pick your dates, we confirm availability on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Aurora Bay Resort — Cox's Bazar",
+    "description": "Sea-facing rooms and quiet luxury on Marine Drive. Book your stay on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Aurora Bay Resort",
+    "description": "A 42-key boutique resort on Marine Drive, Cox's Bazar with sea-facing rooms, suites, a private villa residence, lagoon pool, spa and two restaurants.",
+    "url": "https://aurorabay.com.bd/",
+    "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+8801817807594",
+    "email": "stay@aurorabay.com.bd",
+    "priceRange": "৳8,500 – ৳50,000",
+    "currenciesAccepted": "BDT",
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Marine Drive, Kolatoli",
+      "addressLocality": "Cox's Bazar",
+      "postalCode": "4700",
+      "addressRegion": "Chattogram",
+      "addressCountry": "BD"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 21.4129,
+      "longitude": 92.0058
+    },
+    "amenityFeature": [
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Private beach access",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Outdoor lagoon pool",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Spa",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Restaurant",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Free Wi-Fi",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Airport shuttle",
+        "value": true
+      }
+    ],
+    "starRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "612"
+    },
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F3EC\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#08191A\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}
